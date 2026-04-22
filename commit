@@ -1,0 +1,78 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   gs_data/GS_generator.py
+#	new file:   gs_data/ecb.europa.eu/GS.json
+#	new file:   gs_data/ecb.europa.eu/gs1/gs1.json
+#	new file:   gs_data/ecb.europa.eu/gs1/gs1_GS.txt
+#	new file:   gs_data/ecb.europa.eu/gs1/html_ecb_dei.txt
+#	new file:   gs_data/ecb.europa.eu/gs1/json_generator.py
+#	new file:   gs_data/ecb.europa.eu/gs1/parser_ecb_dei.py
+#	new file:   gs_data/ecb.europa.eu/gs2/gs2.json
+#	new file:   gs_data/ecb.europa.eu/gs2/gs2_GS.txt
+#	new file:   gs_data/ecb.europa.eu/gs2/html_ecb_dec.txt
+#	new file:   gs_data/ecb.europa.eu/gs2/json_generator.py
+#	new file:   gs_data/ecb.europa.eu/gs2/parser_ecb_dec.py
+#	new file:   gs_data/ecb.europa.eu/gs3/gs3.json
+#	new file:   gs_data/ecb.europa.eu/gs3/gs3_GS.txt
+#	new file:   gs_data/ecb.europa.eu/gs3/html_ecb_stab.txt
+#	new file:   gs_data/ecb.europa.eu/gs3/json_generator.py
+#	new file:   gs_data/ecb.europa.eu/gs3/parser_ecb_stab.py
+#	new file:   gs_data/ecb.europa.eu/gs4/gs4.json
+#	new file:   gs_data/ecb.europa.eu/gs4/gs4_GS.txt
+#	new file:   gs_data/ecb.europa.eu/gs4/html_ecb_c1e.txt
+#	new file:   gs_data/ecb.europa.eu/gs4/json_generator.py
+#	new file:   gs_data/ecb.europa.eu/gs4/parser_ecb_c1e.py
+#	new file:   gs_data/ecb.europa.eu/gs5/gs5.json
+#	new file:   gs_data/ecb.europa.eu/gs5/gs5_GS.txt
+#	new file:   gs_data/ecb.europa.eu/gs5/html_ecb_fut.txt
+#	new file:   gs_data/ecb.europa.eu/gs5/json_generator.py
+#	new file:   gs_data/ecb.europa.eu/gs5/parser_ecb_fut.py
+#	new file:   gs_data/en.wikipedia.org/GS.json
+#	new file:   gs_data/en.wikipedia.org/gs1/gs1.json
+#	new file:   gs_data/en.wikipedia.org/gs1/gs1_GS.txt
+#	new file:   gs_data/en.wikipedia.org/gs1/html_wiki_verilog.txt
+#	new file:   gs_data/en.wikipedia.org/gs1/json_generator.py
+#	new file:   gs_data/en.wikipedia.org/gs1/parser_wiki_verilog.py
+#	new file:   gs_data/en.wikipedia.org/gs2/gs2.json
+#	new file:   gs_data/en.wikipedia.org/gs2/gs2_GS.txt
+#	new file:   gs_data/en.wikipedia.org/gs2/html_wiki_jupiter.txt
+#	new file:   gs_data/en.wikipedia.org/gs2/json_generator.py
+#	new file:   gs_data/en.wikipedia.org/gs2/parser_wiki_jupiter.py
+#	new file:   gs_data/en.wikipedia.org/gs3/gs3.json
+#	new file:   gs_data/en.wikipedia.org/gs3/gs3_GS.txt
+#	new file:   gs_data/en.wikipedia.org/gs3/html_wiki_ser.txt
+#	new file:   gs_data/en.wikipedia.org/gs3/json_generator.py
+#	new file:   gs_data/en.wikipedia.org/gs3/parser_wiki_ser.py
+#	new file:   gs_data/en.wikipedia.org/gs4/gs4.json
+#	new file:   gs_data/en.wikipedia.org/gs4/gs4_GS.txt
+#	new file:   gs_data/en.wikipedia.org/gs4/html_wiki_han.txt
+#	new file:   gs_data/en.wikipedia.org/gs4/json_generator.py
+#	new file:   gs_data/en.wikipedia.org/gs4/parser_wiki_han.py
+#	new file:   gs_data/en.wikipedia.org/gs5/gs5.json
+#	new file:   gs_data/en.wikipedia.org/gs5/gs5_GS.txt
+#	new file:   gs_data/en.wikipedia.org/gs5/html_wiki_trump.txt
+#	new file:   gs_data/en.wikipedia.org/gs5/json_generator.py
+#	new file:   gs_data/en.wikipedia.org/gs5/parser_wiki_trump.py
+#
+# Untracked files:
+#	.gitignore
+#	backend/
+#	docker-compose.yaml
+#	domains.json
+#	frontend.py
+#	frontend/
+#	parser/
+#	report.pdf
+#	server.py
+#	../backend/
+#	../src/
+#	../tutto/
+t commit
+
