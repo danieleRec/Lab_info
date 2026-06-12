@@ -2,77 +2,268 @@
 # Please enter the commit message for your changes. Lines starting
 # with '#' will be ignored, and an empty message aborts the commit.
 #
-# On branch master
-#
-# Initial commit
+# On branch main
+# Your branch is ahead of 'origin/main' by 50 commits.
+#   (use "git push" to publish your local commits)
 #
 # Changes to be committed:
-#	new file:   gs_data/GS_generator.py
-#	new file:   gs_data/ecb.europa.eu/GS.json
-#	new file:   gs_data/ecb.europa.eu/gs1/gs1.json
-#	new file:   gs_data/ecb.europa.eu/gs1/gs1_GS.txt
-#	new file:   gs_data/ecb.europa.eu/gs1/html_ecb_dei.txt
-#	new file:   gs_data/ecb.europa.eu/gs1/json_generator.py
-#	new file:   gs_data/ecb.europa.eu/gs1/parser_ecb_dei.py
-#	new file:   gs_data/ecb.europa.eu/gs2/gs2.json
-#	new file:   gs_data/ecb.europa.eu/gs2/gs2_GS.txt
-#	new file:   gs_data/ecb.europa.eu/gs2/html_ecb_dec.txt
-#	new file:   gs_data/ecb.europa.eu/gs2/json_generator.py
-#	new file:   gs_data/ecb.europa.eu/gs2/parser_ecb_dec.py
-#	new file:   gs_data/ecb.europa.eu/gs3/gs3.json
-#	new file:   gs_data/ecb.europa.eu/gs3/gs3_GS.txt
-#	new file:   gs_data/ecb.europa.eu/gs3/html_ecb_stab.txt
-#	new file:   gs_data/ecb.europa.eu/gs3/json_generator.py
-#	new file:   gs_data/ecb.europa.eu/gs3/parser_ecb_stab.py
-#	new file:   gs_data/ecb.europa.eu/gs4/gs4.json
-#	new file:   gs_data/ecb.europa.eu/gs4/gs4_GS.txt
-#	new file:   gs_data/ecb.europa.eu/gs4/html_ecb_c1e.txt
-#	new file:   gs_data/ecb.europa.eu/gs4/json_generator.py
-#	new file:   gs_data/ecb.europa.eu/gs4/parser_ecb_c1e.py
-#	new file:   gs_data/ecb.europa.eu/gs5/gs5.json
-#	new file:   gs_data/ecb.europa.eu/gs5/gs5_GS.txt
-#	new file:   gs_data/ecb.europa.eu/gs5/html_ecb_fut.txt
-#	new file:   gs_data/ecb.europa.eu/gs5/json_generator.py
-#	new file:   gs_data/ecb.europa.eu/gs5/parser_ecb_fut.py
-#	new file:   gs_data/en.wikipedia.org/GS.json
-#	new file:   gs_data/en.wikipedia.org/gs1/gs1.json
-#	new file:   gs_data/en.wikipedia.org/gs1/gs1_GS.txt
-#	new file:   gs_data/en.wikipedia.org/gs1/html_wiki_verilog.txt
-#	new file:   gs_data/en.wikipedia.org/gs1/json_generator.py
-#	new file:   gs_data/en.wikipedia.org/gs1/parser_wiki_verilog.py
-#	new file:   gs_data/en.wikipedia.org/gs2/gs2.json
-#	new file:   gs_data/en.wikipedia.org/gs2/gs2_GS.txt
-#	new file:   gs_data/en.wikipedia.org/gs2/html_wiki_jupiter.txt
-#	new file:   gs_data/en.wikipedia.org/gs2/json_generator.py
-#	new file:   gs_data/en.wikipedia.org/gs2/parser_wiki_jupiter.py
-#	new file:   gs_data/en.wikipedia.org/gs3/gs3.json
-#	new file:   gs_data/en.wikipedia.org/gs3/gs3_GS.txt
-#	new file:   gs_data/en.wikipedia.org/gs3/html_wiki_ser.txt
-#	new file:   gs_data/en.wikipedia.org/gs3/json_generator.py
-#	new file:   gs_data/en.wikipedia.org/gs3/parser_wiki_ser.py
-#	new file:   gs_data/en.wikipedia.org/gs4/gs4.json
-#	new file:   gs_data/en.wikipedia.org/gs4/gs4_GS.txt
-#	new file:   gs_data/en.wikipedia.org/gs4/html_wiki_han.txt
-#	new file:   gs_data/en.wikipedia.org/gs4/json_generator.py
-#	new file:   gs_data/en.wikipedia.org/gs4/parser_wiki_han.py
-#	new file:   gs_data/en.wikipedia.org/gs5/gs5.json
-#	new file:   gs_data/en.wikipedia.org/gs5/gs5_GS.txt
-#	new file:   gs_data/en.wikipedia.org/gs5/html_wiki_trump.txt
-#	new file:   gs_data/en.wikipedia.org/gs5/json_generator.py
-#	new file:   gs_data/en.wikipedia.org/gs5/parser_wiki_trump.py
+#	new file:   ../.gitignore
+#	new file:   ../backend/Dockerfile
+#	new file:   ../backend/requirements.txt
+#	new file:   ../backend/src/crawler.py
+#	new file:   ../backend/src/evaluator.py
+#	new file:   ../backend/src/remove_markdown.py
+#	new file:   ../backend/src/server.py
+#	new file:   ../docker-compose.yaml
+#	new file:   ../domains.json
+#	new file:   ../frontend.py
+#	new file:   ../frontend/Dockerfile
+#	new file:   ../frontend/requirements.txt
+#	new file:   ../frontend/src/frontend.py
+#	new file:   ../frontend/templates/index.html
+#	modified:   en.wikipedia.org/GS.json
+#	modified:   en.wikipedia.org/gs1/gs1.json
+#	modified:   en.wikipedia.org/gs1/html_wiki_verilog.txt
+#	modified:   en.wikipedia.org/gs1/json_generator.py
+#	modified:   en.wikipedia.org/gs1/parser_wiki_verilog.py
+#	new file:   en.wikipedia.org/gs10/gs10.json
+#	new file:   en.wikipedia.org/gs10/gs10_GS.txt
+#	new file:   en.wikipedia.org/gs10/html_wiki_draghi.txt
+#	new file:   en.wikipedia.org/gs10/json_generator.py
+#	new file:   en.wikipedia.org/gs10/parser_wiki_draghi.py
+#	modified:   en.wikipedia.org/gs2/gs2.json
+#	modified:   en.wikipedia.org/gs2/html_wiki_jupiter.txt
+#	modified:   en.wikipedia.org/gs2/json_generator.py
+#	modified:   en.wikipedia.org/gs2/parser_wiki_jupiter.py
+#	modified:   en.wikipedia.org/gs3/gs3.json
+#	modified:   en.wikipedia.org/gs3/html_wiki_ser.txt
+#	modified:   en.wikipedia.org/gs3/json_generator.py
+#	modified:   en.wikipedia.org/gs3/parser_wiki_ser.py
+#	modified:   en.wikipedia.org/gs4/gs4.json
+#	modified:   en.wikipedia.org/gs4/html_wiki_han.txt
+#	modified:   en.wikipedia.org/gs4/json_generator.py
+#	modified:   en.wikipedia.org/gs4/parser_wiki_han.py
+#	modified:   en.wikipedia.org/gs5/gs5.json
+#	modified:   en.wikipedia.org/gs5/gs5_GS.txt
+#	modified:   en.wikipedia.org/gs5/html_wiki_trump.txt
+#	modified:   en.wikipedia.org/gs5/json_generator.py
+#	modified:   en.wikipedia.org/gs5/parser_wiki_trump.py
+#	new file:   en.wikipedia.org/gs6/gs6.json
+#	new file:   en.wikipedia.org/gs6/gs6_GS.txt
+#	new file:   en.wikipedia.org/gs6/html_wiki_charles.txt
+#	new file:   en.wikipedia.org/gs6/json_generator.py
+#	new file:   en.wikipedia.org/gs6/parser_wiki_charles.py
+#	new file:   en.wikipedia.org/gs7/gs7.json
+#	new file:   en.wikipedia.org/gs7/gs7_GS.txt
+#	new file:   en.wikipedia.org/gs7/html_wiki_spinoza.txt
+#	new file:   en.wikipedia.org/gs7/json_generator.py
+#	new file:   en.wikipedia.org/gs7/parser_wiki_spinoza.py
+#	new file:   en.wikipedia.org/gs8/gs8.json
+#	new file:   en.wikipedia.org/gs8/gs8_GS.txt
+#	new file:   en.wikipedia.org/gs8/html_wiki_musk.txt
+#	new file:   en.wikipedia.org/gs8/json_generator.py
+#	new file:   en.wikipedia.org/gs8/parser_wiki_musk.py
+#	new file:   en.wikipedia.org/gs9/gs9.json
+#	new file:   en.wikipedia.org/gs9/gs9_GS.txt
+#	new file:   en.wikipedia.org/gs9/html_wiki_nvidia.txt
+#	new file:   en.wikipedia.org/gs9/json_generator.py
+#	new file:   en.wikipedia.org/gs9/parser_wiki_nvidia.py
+#	new file:   www.ecb.europa.eu/GS.json
+#	new file:   www.ecb.europa.eu/gs1/gs1.json
+#	new file:   www.ecb.europa.eu/gs1/gs1_GS.txt
+#	new file:   www.ecb.europa.eu/gs1/html_ecb_dei.txt
+#	new file:   www.ecb.europa.eu/gs1/json_generator.py
+#	new file:   www.ecb.europa.eu/gs1/parser_ecb_dei.py
+#	new file:   www.ecb.europa.eu/gs10/gs10.json
+#	new file:   www.ecb.europa.eu/gs10/gs10_GS.txt
+#	new file:   www.ecb.europa.eu/gs10/html_ecb_coins.txt
+#	new file:   www.ecb.europa.eu/gs10/json_generator.py
+#	new file:   www.ecb.europa.eu/gs10/parser_ecb_coins.py
+#	new file:   www.ecb.europa.eu/gs2/gs2.json
+#	new file:   www.ecb.europa.eu/gs2/gs2_GS.txt
+#	new file:   www.ecb.europa.eu/gs2/html_ecb_afb.txt
+#	new file:   www.ecb.europa.eu/gs2/json_generator.py
+#	new file:   www.ecb.europa.eu/gs2/parser_ecb_afb.py
+#	new file:   www.ecb.europa.eu/gs3/gs3.json
+#	new file:   www.ecb.europa.eu/gs3/gs3_GS.txt
+#	new file:   www.ecb.europa.eu/gs3/html_ecb_stab.txt
+#	new file:   www.ecb.europa.eu/gs3/json_generator.py
+#	new file:   www.ecb.europa.eu/gs3/parser_ecb_stab.py
+#	new file:   www.ecb.europa.eu/gs4/gs4.json
+#	new file:   www.ecb.europa.eu/gs4/gs4_GS.txt
+#	new file:   www.ecb.europa.eu/gs4/html_ecb_c1e.txt
+#	new file:   www.ecb.europa.eu/gs4/json_generator.py
+#	new file:   www.ecb.europa.eu/gs4/parser_ecb_c1e.py
+#	new file:   www.ecb.europa.eu/gs5/gs5.json
+#	new file:   www.ecb.europa.eu/gs5/gs5_GS.txt
+#	new file:   www.ecb.europa.eu/gs5/html_ecb_fut.txt
+#	new file:   www.ecb.europa.eu/gs5/json_generator.py
+#	new file:   www.ecb.europa.eu/gs5/parser_ecb_fut.py
+#	new file:   www.ecb.europa.eu/gs6/gs6.json
+#	new file:   www.ecb.europa.eu/gs6/gs6_GS.txt
+#	new file:   www.ecb.europa.eu/gs6/html_ecb_bulgaria.txt
+#	new file:   www.ecb.europa.eu/gs6/json_generator.py
+#	new file:   www.ecb.europa.eu/gs6/parser_ecb_bulgaria.py
+#	new file:   www.ecb.europa.eu/gs7/gs7.json
+#	new file:   www.ecb.europa.eu/gs7/gs7_GS.txt
+#	new file:   www.ecb.europa.eu/gs7/html_ecb_euro.txt
+#	new file:   www.ecb.europa.eu/gs7/json_generator.py
+#	new file:   www.ecb.europa.eu/gs7/parser_ecb_euro.py
+#	new file:   www.ecb.europa.eu/gs8/gs8.json
+#	new file:   www.ecb.europa.eu/gs8/gs8_GS.txt
+#	new file:   www.ecb.europa.eu/gs8/html_ecb_risk.txt
+#	new file:   www.ecb.europa.eu/gs8/json_generator.py
+#	new file:   www.ecb.europa.eu/gs8/parser_ecb_risk.py
+#	new file:   www.ecb.europa.eu/gs9/gs9.json
+#	new file:   www.ecb.europa.eu/gs9/gs9_GS.txt
+#	new file:   www.ecb.europa.eu/gs9/html_ecb_slovacchia.txt
+#	new file:   www.ecb.europa.eu/gs9/json_generator.py
+#	new file:   www.ecb.europa.eu/gs9/parser_ecb_slovacchia.py
+#	new file:   ../parser/html_ecb.txt
+#	new file:   ../parser/parser_cleaner.py
+#	new file:   ../parser/parser_tester.py
+#	new file:   ../progetto-gruppo
+#	new file:   ../report.pdf
+#	new file:   ../server.py
+#
+# Changes not staged for commit:
+#	deleted:    ../../.gitignore
+#	modified:   ../.gitignore
+#	modified:   ../backend/Dockerfile
+#	modified:   ../backend/requirements.txt
+#	modified:   ../backend/src/crawler.py
+#	modified:   ../backend/src/evaluator.py
+#	modified:   ../backend/src/remove_markdown.py
+#	modified:   ../backend/src/server.py
+#	modified:   ../docker-compose.yaml
+#	modified:   ../domains.json
+#	deleted:    ../frontend.py
+#	modified:   ../frontend/Dockerfile
+#	modified:   ../frontend/requirements.txt
+#	modified:   ../frontend/src/frontend.py
+#	modified:   ../frontend/templates/index.html
+#	modified:   GS_generator.py
+#	deleted:    ecb.europa.eu/GS.json
+#	deleted:    ecb.europa.eu/gs1/gs1.json
+#	deleted:    ecb.europa.eu/gs1/gs1_GS.txt
+#	deleted:    ecb.europa.eu/gs1/html_ecb_dei.txt
+#	deleted:    ecb.europa.eu/gs1/json_generator.py
+#	deleted:    ecb.europa.eu/gs1/parser_ecb_dei.py
+#	deleted:    ecb.europa.eu/gs2/gs2.json
+#	deleted:    ecb.europa.eu/gs2/gs2_GS.txt
+#	deleted:    ecb.europa.eu/gs2/html_ecb_dec.txt
+#	deleted:    ecb.europa.eu/gs2/json_generator.py
+#	deleted:    ecb.europa.eu/gs2/parser_ecb_dec.py
+#	deleted:    ecb.europa.eu/gs3/gs3.json
+#	deleted:    ecb.europa.eu/gs3/gs3_GS.txt
+#	deleted:    ecb.europa.eu/gs3/html_ecb_stab.txt
+#	deleted:    ecb.europa.eu/gs3/json_generator.py
+#	deleted:    ecb.europa.eu/gs3/parser_ecb_stab.py
+#	deleted:    ecb.europa.eu/gs4/gs4.json
+#	deleted:    ecb.europa.eu/gs4/gs4_GS.txt
+#	deleted:    ecb.europa.eu/gs4/html_ecb_c1e.txt
+#	deleted:    ecb.europa.eu/gs4/json_generator.py
+#	deleted:    ecb.europa.eu/gs4/parser_ecb_c1e.py
+#	deleted:    ecb.europa.eu/gs5/gs5.json
+#	deleted:    ecb.europa.eu/gs5/gs5_GS.txt
+#	deleted:    ecb.europa.eu/gs5/html_ecb_fut.txt
+#	deleted:    ecb.europa.eu/gs5/json_generator.py
+#	deleted:    ecb.europa.eu/gs5/parser_ecb_fut.py
+#	deleted:    ../parser/html_ecb.txt
+#	deleted:    ../parser/parser_cleaner.py
+#	deleted:    ../parser/parser_tester.py
+#	deleted:    ../progetto-gruppo
+#	modified:   ../report.pdf
+#	deleted:    ../server.py
+#	deleted:    ../../README.md
+#	deleted:    ../../backend/Dockerfile
+#	deleted:    ../../backend/requirements.txt
+#	deleted:    ../../backend/src/crawler.py
+#	deleted:    ../../backend/src/evaluator.py
+#	deleted:    ../../backend/src/remove_markdown.py
+#	deleted:    ../../backend/src/server.py
+#	deleted:    ../../commit
+#	deleted:    ../../docker-compose.yaml
+#	deleted:    ../../domains.json
+#	deleted:    ../../frontend.py
+#	deleted:    ../../frontend/Dockerfile
+#	deleted:    ../../frontend/requirements.txt
+#	deleted:    ../../frontend/src/frontend.py
+#	deleted:    ../../frontend/templates/index.html
+#	deleted:    ../../gs_data/GS_generator.py
+#	deleted:    ../../gs_data/ecb.europa.eu/GS.json
+#	deleted:    ../../gs_data/ecb.europa.eu/gs1/gs1.json
+#	deleted:    ../../gs_data/ecb.europa.eu/gs1/gs1_GS.txt
+#	deleted:    ../../gs_data/ecb.europa.eu/gs1/html_ecb_dei.txt
+#	deleted:    ../../gs_data/ecb.europa.eu/gs1/json_generator.py
+#	deleted:    ../../gs_data/ecb.europa.eu/gs1/markdown_ecb_dei.md
+#	deleted:    ../../gs_data/ecb.europa.eu/gs1/parser_ecb_dei.py
+#	deleted:    ../../gs_data/ecb.europa.eu/gs2/gs2.json
+#	deleted:    ../../gs_data/ecb.europa.eu/gs2/gs2_GS.txt
+#	deleted:    ../../gs_data/ecb.europa.eu/gs2/html_ecb_dec.txt
+#	deleted:    ../../gs_data/ecb.europa.eu/gs2/json_generator.py
+#	deleted:    ../../gs_data/ecb.europa.eu/gs2/markdown_ecb_dec.md
+#	deleted:    ../../gs_data/ecb.europa.eu/gs2/parser_ecb_dec.py
+#	deleted:    ../../gs_data/ecb.europa.eu/gs3/gs3.json
+#	deleted:    ../../gs_data/ecb.europa.eu/gs3/gs3_GS.txt
+#	deleted:    ../../gs_data/ecb.europa.eu/gs3/html_ecb_stab.txt
+#	deleted:    ../../gs_data/ecb.europa.eu/gs3/json_generator.py
+#	deleted:    ../../gs_data/ecb.europa.eu/gs3/markdown_ecb_stab.md
+#	deleted:    ../../gs_data/ecb.europa.eu/gs3/parser_ecb_stab.py
+#	deleted:    ../../gs_data/ecb.europa.eu/gs4/gs4.json
+#	deleted:    ../../gs_data/ecb.europa.eu/gs4/gs4_GS.txt
+#	deleted:    ../../gs_data/ecb.europa.eu/gs4/html_ecb_c1e.txt
+#	deleted:    ../../gs_data/ecb.europa.eu/gs4/json_generator.py
+#	deleted:    ../../gs_data/ecb.europa.eu/gs4/markdown_ecb_c1e.md
+#	deleted:    ../../gs_data/ecb.europa.eu/gs4/parser_ecb_c1e.py
+#	deleted:    ../../gs_data/ecb.europa.eu/gs5/gs5.json
+#	deleted:    ../../gs_data/ecb.europa.eu/gs5/gs5_GS.txt
+#	deleted:    ../../gs_data/ecb.europa.eu/gs5/html_ecb_fut.txt
+#	deleted:    ../../gs_data/ecb.europa.eu/gs5/json_generator.py
+#	deleted:    ../../gs_data/ecb.europa.eu/gs5/markdown_ecb_fut.md
+#	deleted:    ../../gs_data/ecb.europa.eu/gs5/parser_ecb_fut.py
+#	deleted:    ../../gs_data/en.wikipedia.org/GS.json
+#	deleted:    ../../gs_data/en.wikipedia.org/gs1/gs1.json
+#	deleted:    ../../gs_data/en.wikipedia.org/gs1/gs1_GS.txt
+#	deleted:    ../../gs_data/en.wikipedia.org/gs1/html_ecb_ben.txt
+#	deleted:    ../../gs_data/en.wikipedia.org/gs1/json_generator.py
+#	deleted:    ../../gs_data/en.wikipedia.org/gs1/markdown_ecb_ben.md
+#	deleted:    ../../gs_data/en.wikipedia.org/gs1/parser_ecb_ben.py
+#	deleted:    ../../gs_data/en.wikipedia.org/gs2/gs2.json
+#	deleted:    ../../gs_data/en.wikipedia.org/gs2/gs2_GS.txt
+#	deleted:    ../../gs_data/en.wikipedia.org/gs2/html_ecb_dec.txt
+#	deleted:    ../../gs_data/en.wikipedia.org/gs2/json_generator.py
+#	deleted:    ../../gs_data/en.wikipedia.org/gs2/markdown_ecb_dec.md
+#	deleted:    ../../gs_data/en.wikipedia.org/gs2/parser_ecb_dec.py
+#	deleted:    ../../gs_data/en.wikipedia.org/gs3/gs3.json
+#	deleted:    ../../gs_data/en.wikipedia.org/gs3/gs3_GS.txt
+#	deleted:    ../../gs_data/en.wikipedia.org/gs3/html_ecb_stab.txt
+#	deleted:    ../../gs_data/en.wikipedia.org/gs3/json_generator.py
+#	deleted:    ../../gs_data/en.wikipedia.org/gs3/markdown_ecb_stab.md
+#	deleted:    ../../gs_data/en.wikipedia.org/gs3/parser_ecb_stab.py
+#	deleted:    ../../gs_data/en.wikipedia.org/gs4/g4.json
+#	deleted:    ../../gs_data/en.wikipedia.org/gs4/gs4_GS.txt
+#	deleted:    ../../gs_data/en.wikipedia.org/gs4/html_ecb_med.txt
+#	deleted:    ../../gs_data/en.wikipedia.org/gs4/json_generator.py
+#	deleted:    ../../gs_data/en.wikipedia.org/gs4/markdown_ecb_med.md
+#	deleted:    ../../gs_data/en.wikipedia.org/gs4/parser_ecb_med.py
+#	deleted:    ../../gs_data/en.wikipedia.org/gs5/gs5.json
+#	deleted:    ../../gs_data/en.wikipedia.org/gs5/gs5_GS.txt
+#	deleted:    ../../gs_data/en.wikipedia.org/gs5/html_ecb_fut.txt
+#	deleted:    ../../gs_data/en.wikipedia.org/gs5/json_generator.py
+#	deleted:    ../../gs_data/en.wikipedia.org/gs5/markdown_ecb_fut.md
+#	deleted:    ../../gs_data/en.wikipedia.org/gs5/parser_ecb_fut.py
+#	deleted:    ../../parser/html_ecb.txt
+#	deleted:    ../../parser/markdown_ecb.md
+#	deleted:    ../../parser/parser_cleaner.py
+#	deleted:    ../../parser/parser_tester.py
+#	deleted:    ../../report.pdf
+#	deleted:    ../../server.py
 #
 # Untracked files:
-#	.gitignore
-#	backend/
-#	docker-compose.yaml
-#	domains.json
-#	frontend.py
-#	frontend/
-#	parser/
-#	report.pdf
-#	server.py
-#	../backend/
-#	../src/
-#	../tutto/
-t commit
-
+#	../frontend/templates/home.html
+#	apps.apple.com/
+#	www.tandfonline.com/
+#	../init.sql
+#	../../Progetto_Lab/
+#

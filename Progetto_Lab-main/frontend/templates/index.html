@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parser UI</title>
+    <style>
+        .side-by-side {
+            display: flex;
+            gap: 24px;
+            margin-top: 16px;
+        }
+        .side-by-side > div {
+            flex: 1;
+            min-width: 0;
+        }
+        pre {
+            white-space: pre-wrap;
+            word-break: break-word;
+            background: #f4f4f4;
+            padding: 10px;
+            border-radius: 4px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .metrics {
+            background: #eef6ee;
+            border-left: 4px solid #4caf50;
+            padding: 12px 16px;
+            margin-top: 16px;
+            border-radius: 4px;
+        }
+        .metrics table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        .metrics td {
+            padding: 4px 12px;
+        }
+        .metrics td:first-child {
+            font-weight: bold;
+            width: 120px;
+        }
+        .url-row {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+        .url-row input[type="text"] {
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Parser UI</h1>
+
+<!-- INPUT URL con menu dominio affiancato -->
+<form action="/parse_ui" method="post">
+    <div class="url-row">
+        <input type="text" name="url" placeholder="Inserisci URL" value="{{ prefill_url or '' }}">
+
+        <!--
+            Menu a tendina dei domini disponibili.
+            Quando l'utente seleziona un dominio e clicca "Vai al GS",
+            il form viene inviato all'endpoint /select_domain che aggiorna
+            la lista GS e pre-compila l'URL con il primo GS del dominio.
+        -->
+        <select name="domain_select" id="domain_select">
+            <option value="">-- Scegli dominio --</option>
+            {% for d in domains %}
+                <option value="{{ d }}" {% if d == selected_domain %}selected{% endif %}>
+                    {{ d }}
+                </option>
+            {% endfor %}
+        </select>
+
+        <button type="submit">Parse</button>
+
+        <!--
+            Bottone separato che invia il form a /select_domain invece di /parse_ui.
+            In questo modo l'utente può prima sfogliare i GS di un dominio
+            senza dover ancora avviare il parser.
+        -->
+        <button type="submit" formaction="/select_domain">Vai al GS</button>
+    </div>
+</form>
+
+{% if error %}
+    <p style="color: red;">Error: {{ error }}</p>
+{% endif %}
+
+<hr>
+
+<!-- DROPDOWN GS: mostra gli URL del dominio selezionato/corrente -->
+{% if gs_list %}
+<form action="/parse_ui" method="post">
+    <select name="url">
+        {% for item in gs_list %}
+            <option value="{{ item.url }}">{{ item.url }}</option>
+        {% endfor %}
+    </select>
+    <button type="submit">Usa GS</button>
+</form>
+{% endif %}
+
+<hr>
+
+{% if parsed %}
+    <h2>{{ parsed.title }}</h2>
+
+    <h3>Parsed Text</h3>
+    <pre>{{ parsed.parsed_text }}</pre>
+
+    <!-- LAYOUT AFFIANCATO: HTML a sinistra, Gold a destra -->
+    <div class="side-by-side">
+        <div>
+            <h3>HTML Text</h3>
+            <pre>{{ parsed.html_text }}</pre>
+        </div>
+        <div>
+            {% if gold %}
+                <h3>Gold Text</h3>
+                <pre>{{ gold.gold_text }}</pre>
+
+                {% if eval %}
+                <div class="metrics">
+                    <h3 style="margin-top:0">Metriche di valutazione</h3>
+                    <table>
+                        <tr>
+                            <td>Precision</td>
+                            <td>{{ "%.4f"|format(eval.token_level_eval.precision) }}</td>
+                        </tr>
+                        <tr>
+                            <td>Recall</td>
+                            <td>{{ "%.4f"|format(eval.token_level_eval.recall) }}</td>
+                        </tr>
+                        <tr>
+                            <td>F1</td>
+                            <td>{{ "%.4f"|format(eval.token_level_eval.f1) }}</td>
+                        </tr>
+                    </table>
+                </div>
+                {% endif %}
+            {% endif %}
+        </div>
+    </div>
+{% endif %}
+
+</body>
+</html>
